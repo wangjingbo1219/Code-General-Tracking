@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "g1-tracker"
+version = "0.1.0"
+description = "A motion tracker for the Unitree G1 in plain code: no network, no training, no physics library inside"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy"]
+
+[project.optional-dependencies]
+sim = ["mujoco"]
+test = ["pytest"]
+
+[tool.setuptools]
+packages = ["g1_tracker"]
+
+[tool.setuptools.package-data]
+g1_tracker = ["g1body.c", "g1_numbers.npz"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

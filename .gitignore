@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+.pytest_cache/
+# compiled at the first run
+g1_tracker/libg1.so*
+# loaded by scripts/get_data.py; not ours to hand on
+data/
+*.npz
+!g1_tracker/g1_numbers.npz
+*.mp4
+MUJOCO_LOG.TXT
